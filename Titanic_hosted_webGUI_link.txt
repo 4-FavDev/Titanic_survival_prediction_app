@@ -2,5 +2,5 @@ Name: Matthew Favour Imaobong
 Matric Number: 23CG034094
 Machine Learning Algorithm Used: Random Forest Classifier
 Model persistence method used: Joblib
-Live URL: [Paste your Render.com URL here]
+Live URL: https://titanic-survival-prediction-app-zrtm.onrender.com/
 GitHub repository link: https://github.com/4-FavDev/Titanic_survival_prediction_app.git
